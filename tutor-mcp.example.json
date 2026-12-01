@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "tutor": {
+      "command": "python",
+      "args": ["path/to/tahesab-ai-assistant/tutor_mcp.py"],
+      "env": {
+        "TUTOR_SSH_HOST": "student-pc",
+        "TUTOR_KB_DIR": "path/to/your/knowledge/tahesab"
+      }
+    }
+  }
+}

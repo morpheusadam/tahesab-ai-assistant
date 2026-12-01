@@ -1,0 +1,7 @@
+# bridge.py and speechd.py (tutor PC). tutor_mcp.py and tutor_config.py use only the standard library.
+numpy
+faster-whisper
+edge-tts
+# Optional, for Whisper on an NVIDIA GPU (CUDA 12 runtime DLLs):
+# nvidia-cublas-cu12
+# nvidia-cudnn-cu12

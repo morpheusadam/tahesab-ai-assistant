@@ -1,0 +1,18 @@
+# runtime data and logs
+logs/
+tahesab-live/
+knowledge/
+weights/
+*.log
+# generated at runtime by bridge.py (contains local paths)
+tutor-mcp.json
+# secrets and local config
+*.token
+.env
+tutor.env
+# python
+vision-venv/
+venv/
+.venv/
+__pycache__/
+*.pyc

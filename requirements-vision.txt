@@ -1,0 +1,6 @@
+# visiond.py, installed into its own venv (vision-venv). Install a CUDA build of torch for GPU speed.
+ultralytics
+easyocr
+torch
+pillow
+numpy
